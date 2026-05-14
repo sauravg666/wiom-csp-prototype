@@ -49,6 +49,18 @@ body {
     background: rgba(217, 0, 141, 0.18);
     outline-color: #D9008D;
 }
+/* Triggered by proto.js when the user clicks a non-hotspot area of the
+   phone frame — every hotspot pulses briefly so the user can see where
+   the tappable areas are. */
+.frame.reveal .hotspot {
+    background: rgba(217, 0, 141, 0.22);
+    outline-color: #D9008D;
+    animation: pulse 1.2s ease-out;
+}
+@keyframes pulse {
+    0%   { background: rgba(217, 0, 141, 0.45); }
+    100% { background: rgba(217, 0, 141, 0.22); }
+}
 .meta {
     color: #555;
     font-size: 14px;

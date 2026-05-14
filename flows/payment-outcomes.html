@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Payment outcomes</title>
+<style>
+  body { margin:0; background:#F5F2FA; font-family:-apple-system,Segoe UI,sans-serif; color:#1A1828; }
+  .page { max-width:1600px; margin:0 auto; padding:32px 24px; }
+  h1 { font-size:24px; color:#D9008D; margin:16px 0 8px; }
+  .back { color:#D9008D; text-decoration:none; font-weight:600; }
+  .lede { font-size:14px; color:#555; max-width:760px; line-height:1.6; margin-bottom:24px; }
+  .row { display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start; }
+  .step { width:240px; background:#fff; border-radius:16px; box-shadow:0 2px 8px rgba(0,0,0,.08); overflow:hidden; text-decoration:none; color:#1A1828; flex-shrink:0; }
+  .step:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(20,12,50,.15); }
+  .step img { width:100%; display:block; }
+  .step .label { padding:10px 14px 2px; font-size:13px; font-weight:600; }
+  .step .sub { padding:0 14px 12px; font-size:11px; color:#888; }
+</style>
+</head><body>
+<div class="page">
+  <a class="back" href="../index.html">← All flows</a>
+  <h1>Payment outcomes</h1>
+  <div class="lede">The mock payment can resolve to <b>Success</b> (celebratory hero), <b>Pending</b> (warning-toned hourglass), or <b>Failure</b> (red X + reason + Retry). Toggle the outcome from the wallet debug panel — tapping any chip auto-launches AddFunds so you can walk the chosen scenario end-to-end.</div>
+  <div class="row">
+    <a class="step" href="../screens/add-funds-success.html"><img src="../images/add-funds-success.png"><div class="label">Success</div><div class="sub">Brand-pink check · new balance</div></a>
+    <a class="step" href="../screens/add-funds-pending.html"><img src="../images/add-funds-pending.png"><div class="label">Pending</div><div class="sub">Warning yellow · 🕐</div></a>
+    <a class="step" href="../screens/add-funds-failure.html"><img src="../images/add-funds-failure.png"><div class="label">Failure</div><div class="sub">Red · reason · Retry</div></a>
+  </div>
+</div>
+</body></html>

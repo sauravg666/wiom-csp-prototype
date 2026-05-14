@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Low balance order flow</title>
+<style>
+  body { margin:0; background:#F5F2FA; font-family:-apple-system,Segoe UI,sans-serif; color:#1A1828; }
+  .page { max-width:1600px; margin:0 auto; padding:32px 24px; }
+  h1 { font-size:24px; color:#D9008D; margin:16px 0 8px; }
+  .back { color:#D9008D; text-decoration:none; font-weight:600; }
+  .lede { font-size:14px; color:#555; max-width:760px; line-height:1.6; margin-bottom:24px; }
+  .row { display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; }
+  .step { width:200px; background:#fff; border-radius:16px; box-shadow:0 2px 8px rgba(0,0,0,.08); overflow:hidden; text-decoration:none; color:#1A1828; flex-shrink:0; }
+  .step:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(20,12,50,.15); }
+  .step img { width:100%; display:block; }
+  .step .label { padding:8px 12px 2px; font-size:12px; font-weight:600; }
+  .step .sub { padding:0 12px 10px; font-size:11px; color:#888; }
+  .arrow { align-self:center; font-size:24px; color:#D9008D; flex-shrink:0; }
+</style>
+</head><body>
+<div class="page">
+  <a class="back" href="../index.html">← All flows</a>
+  <h1>Low wallet balance during a NetBox order</h1>
+  <div class="lede">Partner tries to place an order their wallet can't cover. Centered modal intercepts → top-up via AddFunds in payoff mode (amount locked, jumps straight to method picker) → on success the order auto-places and the partner sees the order-placed dialog. No "Payment complete" screen in between.</div>
+  <div class="row">
+    <a class="step" href="../screens/netbox-home.html"><img src="../images/netbox-home.png"><div class="label">1. NetBox home</div><div class="sub">Tap "+ नया ऑर्डर"</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/quantity-sheet.html"><img src="../images/quantity-sheet.png"><div class="label">2. Quantity sheet</div><div class="sub">5 → रिक्वेस्ट भेजें</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/low-balance-dialog.html"><img src="../images/low-balance-dialog.png"><div class="label">3. Low balance modal</div><div class="sub">Order ₹1k · short ₹500</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/add-funds-payoff-order-method.html"><img src="../images/add-funds-payoff-order-method.png"><div class="label">4. Payoff method</div><div class="sub">₹500 locked</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/add-funds-processing.html"><img src="../images/add-funds-processing.png"><div class="label">5. Processing</div><div class="sub">Auto-fires order</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/order-success-dialog.html"><img src="../images/order-success-dialog.png"><div class="label">6. Order placed</div><div class="sub">रिक्वेस्ट भेज दी गई है</div></a>
+  </div>
+</div>
+</body></html>

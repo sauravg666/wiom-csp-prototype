@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Wiom CSP Prototype — Wallet & NetBox Order Cases</title>
+<style>
+  body { margin:0; background:#F5F2FA; font-family:-apple-system,Segoe UI,sans-serif; color:#1A1828; }
+  .page { max-width:1400px; margin:0 auto; padding:32px 24px; }
+  h1 { font-size:28px; color:#D9008D; margin:0 0 8px; }
+  .lede { font-size:14px; color:#555; max-width:760px; line-height:1.6; margin-bottom:24px; }
+  .meta-card { background:#fff; border-radius:12px; padding:16px 20px; box-shadow:0 1px 4px rgba(0,0,0,.06); margin-bottom:24px; max-width:760px; font-size:13px; line-height:1.6; }
+  .meta-card b { color:#D9008D; }
+  .nav { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:32px; }
+  .nav a { background:#D9008D; color:#fff; text-decoration:none; padding:8px 14px; border-radius:999px; font-weight:600; font-size:13px; }
+  .nav a:hover { background:#B0006F; }
+  .section-h { font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:#888; margin:32px 0 12px; padding-bottom:6px; border-bottom:2px solid #FFE5F6; }
+  .grid { display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start; }
+  .thumb { width:240px; background:#fff; border-radius:18px; box-shadow:0 2px 8px rgba(0,0,0,.08); overflow:hidden; text-decoration:none; color:#1A1828; transition:transform .15s, box-shadow .15s; flex-shrink:0; }
+  .thumb:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(20,12,50,.15); }
+  .thumb img { width:100%; display:block; }
+  .thumb .label { padding:10px 14px 4px; font-size:13px; font-weight:600; }
+  .thumb .sub { padding:0 14px 12px; font-size:11px; color:#888; }
+</style>
+</head><body>
+<div class="page">
+  <h1>Wiom CSP — Wallet & NetBox Order Cases</h1>
+  <div class="lede">Real screenshots from the <code>Saurav-13th-May-wallet-netbox-cases</code> branch, captured from the device. Click any screen for the full-resolution view; jump into a flow from the buttons below to see the connections.</div>
+  <div class="meta-card"><b>How to use:</b> click a thumbnail to open it at full size. Pick a flow to walk through screens left-to-right. Pure HTML, no backend, no APK — drop the folder anywhere and double-click <code>index.html</code>.</div>
+
+  <div class="nav">
+    <a href="flows/add-money.html">Add money flow</a>
+    <a href="flows/low-balance.html">Low balance order flow</a>
+    <a href="flows/negative-balance.html">Negative balance payoff</a>
+    <a href="flows/eligibility.html">Eligibility & cap cases</a>
+    <a href="flows/payment-outcomes.html">Payment outcomes</a>
+  </div>
+
+  <div class="section-h">Wallet</div>
+  <div class="grid">
+    <a class="thumb" href="screens/wallet-home.html"><img src="images/wallet-home.png"><div class="label">Wallet home</div><div class="sub">+ पैसे जोड़ें pill · वॉलेट बैलेंस heading</div></a>
+    <a class="thumb" href="screens/wallet-home-negative.html"><img src="images/wallet-home-negative.png"><div class="label">Negative balance</div><div class="sub">देय राशि · ₹2,000 चुकाएं</div></a>
+    <a class="thumb" href="screens/ledger.html"><img src="images/ledger.png"><div class="label">सभी लेन-देन</div><div class="sub">All deposit cases · pending · failed</div></a>
+    <a class="thumb" href="screens/wallet-debug.html"><img src="images/wallet-debug.png"><div class="label">Wallet debug panel</div><div class="sub">Payment outcome · polarity</div></a>
+  </div>
+
+  <div class="section-h">Add Funds (wallet top-up)</div>
+  <div class="grid">
+    <a class="thumb" href="screens/add-funds-input.html"><img src="images/add-funds-input.png"><div class="label">Amount entry</div><div class="sub">अपना अमाउंट · झटपट रकम chips</div></a>
+    <a class="thumb" href="screens/add-funds-method.html"><img src="images/add-funds-method.png"><div class="label">Payment method</div><div class="sub">UPI + wallets picker</div></a>
+    <a class="thumb" href="screens/add-funds-processing.html"><img src="images/add-funds-processing.png"><div class="label">Processing</div><div class="sub">~2.5s mock dwell</div></a>
+    <a class="thumb" href="screens/add-funds-success.html"><img src="images/add-funds-success.png"><div class="label">Success</div><div class="sub">Hero check + new balance</div></a>
+    <a class="thumb" href="screens/add-funds-pending.html"><img src="images/add-funds-pending.png"><div class="label">Pending</div><div class="sub">Warning yellow + 🕐</div></a>
+    <a class="thumb" href="screens/add-funds-failure.html"><img src="images/add-funds-failure.png"><div class="label">Failure</div><div class="sub">Reason + Retry</div></a>
+    <a class="thumb" href="screens/add-funds-payoff-method.html"><img src="images/add-funds-payoff-method.png"><div class="label">Payoff (negative balance)</div><div class="sub">₹2,000 locked · skip INPUT</div></a>
+    <a class="thumb" href="screens/add-funds-payoff-order-method.html"><img src="images/add-funds-payoff-order-method.png"><div class="label">Payoff (order shortfall)</div><div class="sub">Auto-places order on success</div></a>
+  </div>
+
+  <div class="section-h">NetBox order cases</div>
+  <div class="grid">
+    <a class="thumb" href="screens/netbox-home.html"><img src="images/netbox-home.png"><div class="label">NetBox home</div><div class="sub">Inventory · quick action tiles</div></a>
+    <a class="thumb" href="screens/quantity-sheet.html"><img src="images/quantity-sheet.png"><div class="label">Quantity sheet</div><div class="sub">Stepper jumps in 5s</div></a>
+    <a class="thumb" href="screens/quantity-sheet-cap-error.html"><img src="images/quantity-sheet-cap-error.png"><div class="label">Cap exceeded</div><div class="sub">Inline red error · CTA disabled</div></a>
+    <a class="thumb" href="screens/low-balance-dialog.html"><img src="images/low-balance-dialog.png"><div class="label">Low balance modal</div><div class="sub">Order / balance / net pay rows</div></a>
+    <a class="thumb" href="screens/not-eligible-dialog.html"><img src="images/not-eligible-dialog.png"><div class="label">Not eligible</div><div class="sub">Centered AlertDialog</div></a>
+    <a class="thumb" href="screens/order-success-dialog.html"><img src="images/order-success-dialog.png"><div class="label">Order placed</div><div class="sub">Tracker + रिक्वेस्ट भेज दी गई है</div></a>
+    <a class="thumb" href="screens/netbox-debug.html"><img src="images/netbox-debug.png"><div class="label">NetBox debug panel</div><div class="sub">Wallet · eligibility · cap chips</div></a>
+  </div>
+</div>
+</body></html>

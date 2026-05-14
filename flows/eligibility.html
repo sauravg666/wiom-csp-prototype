@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Eligibility & cap cases</title>
+<style>
+  body { margin:0; background:#F5F2FA; font-family:-apple-system,Segoe UI,sans-serif; color:#1A1828; }
+  .page { max-width:1600px; margin:0 auto; padding:32px 24px; }
+  h1 { font-size:24px; color:#D9008D; margin:16px 0 8px; }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:.5px; color:#888; margin:32px 0 12px; padding-bottom:6px; border-bottom:2px solid #FFE5F6; }
+  .back { color:#D9008D; text-decoration:none; font-weight:600; }
+  .lede { font-size:14px; color:#555; max-width:760px; line-height:1.6; margin-bottom:24px; }
+  .row { display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; }
+  .step { width:200px; background:#fff; border-radius:16px; box-shadow:0 2px 8px rgba(0,0,0,.08); overflow:hidden; text-decoration:none; color:#1A1828; flex-shrink:0; }
+  .step:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(20,12,50,.15); }
+  .step img { width:100%; display:block; }
+  .step .label { padding:8px 12px 2px; font-size:12px; font-weight:600; }
+  .step .sub { padding:0 12px 10px; font-size:11px; color:#888; }
+  .arrow { align-self:center; font-size:24px; color:#D9008D; flex-shrink:0; }
+</style>
+</head><body>
+<div class="page">
+  <a class="back" href="../index.html">← All flows</a>
+  <h1>Order eligibility & cap-exceeded</h1>
+  <div class="lede">Two related blocks: a partner can be entirely <b>not eligible</b> to order (centered AlertDialog blocks the sheet) or eligible but <b>capped</b> at N (sheet opens; stepping above N shows an inline red error and disables the CTA).</div>
+  <h2>Not eligible</h2>
+  <div class="row">
+    <a class="step" href="../screens/netbox-home.html"><img src="../images/netbox-home.png"><div class="label">1. NetBox home</div><div class="sub">Tap "+ नया ऑर्डर"</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/not-eligible-dialog.html"><img src="../images/not-eligible-dialog.png"><div class="label">2. AlertDialog</div><div class="sub">Sheet never opens</div></a>
+  </div>
+  <h2>Cap exceeded</h2>
+  <div class="row">
+    <a class="step" href="../screens/quantity-sheet.html"><img src="../images/quantity-sheet.png"><div class="label">1. Within cap</div><div class="sub">Step + to push above</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/quantity-sheet-cap-error.html"><img src="../images/quantity-sheet-cap-error.png"><div class="label">2. Above cap</div><div class="sub">Inline error · CTA disabled</div></a>
+  </div>
+</div>
+</body></html>

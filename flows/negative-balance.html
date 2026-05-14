@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Negative balance payoff</title>
+<style>
+  body { margin:0; background:#F5F2FA; font-family:-apple-system,Segoe UI,sans-serif; color:#1A1828; }
+  .page { max-width:1600px; margin:0 auto; padding:32px 24px; }
+  h1 { font-size:24px; color:#D9008D; margin:16px 0 8px; }
+  .back { color:#D9008D; text-decoration:none; font-weight:600; }
+  .lede { font-size:14px; color:#555; max-width:760px; line-height:1.6; margin-bottom:24px; }
+  .row { display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; }
+  .step { width:200px; background:#fff; border-radius:16px; box-shadow:0 2px 8px rgba(0,0,0,.08); overflow:hidden; text-decoration:none; color:#1A1828; flex-shrink:0; }
+  .step:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(20,12,50,.15); }
+  .step img { width:100%; display:block; }
+  .step .label { padding:8px 12px 2px; font-size:12px; font-weight:600; }
+  .step .sub { padding:0 12px 10px; font-size:11px; color:#888; }
+  .arrow { align-self:center; font-size:24px; color:#D9008D; flex-shrink:0; }
+</style>
+</head><body>
+<div class="page">
+  <a class="back" href="../index.html">← All flows</a>
+  <h1>Negative wallet balance — pay-off flow</h1>
+  <div class="lede">When the wallet balance goes negative, the card switches to red with a <b>देय राशि</b> caption and the CTA swaps to <b>₹X चुकाएं</b>. Tapping it routes into AddFunds in payoff mode (amount locked, INPUT step skipped). After payment the wallet returns to a normal positive state.</div>
+  <div class="row">
+    <a class="step" href="../screens/wallet-home-negative.html"><img src="../images/wallet-home-negative.png"><div class="label">1. Wallet home (red)</div><div class="sub">−₹2,000 · ₹2,000 चुकाएं</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/add-funds-payoff-method.html"><img src="../images/add-funds-payoff-method.png"><div class="label">2. Payoff method</div><div class="sub">₹2,000 locked, no INPUT</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/add-funds-processing.html"><img src="../images/add-funds-processing.png"><div class="label">3. Processing</div><div class="sub">~2.5s</div></a>
+    <div class="arrow">→</div>
+    <a class="step" href="../screens/add-funds-success.html"><img src="../images/add-funds-success.png"><div class="label">4. Success</div><div class="sub">Wallet back to normal</div></a>
+  </div>
+</div>
+</body></html>

@@ -2,16 +2,18 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <title>Wallet Home — Negative Balance</title>
-<style>
-  body { margin:0; padding:24px; background:#ECE9F2; display:flex; flex-direction:column; align-items:center; gap:16px; font-family:-apple-system,Segoe UI,sans-serif; }
-  .frame { box-shadow:0 12px 36px rgba(20,12,50,.18); border-radius:36px; overflow:hidden; background:#fff; }
-  img { display:block; width:auto; max-width:100%; max-height:90vh; }
-  .back { color:#D9008D; text-decoration:none; font-weight:600; align-self:flex-start; }
-  .meta { color:#555; font-size:14px; max-width:720px; text-align:center; line-height:1.5; }
-  .meta b { color:#D9008D; }
-</style>
+<link rel="stylesheet" href="../proto.css">
 </head><body>
 <a class="back" href="../index.html">← All screens</a>
-<div class="frame"><img src="../images/wallet-home-negative.png" alt="Wallet home — negative balance"></div>
-<div class="meta"><b>Negative wallet balance</b> — hero amount in red, caption "देय राशि", primary CTA swaps to "₹2,000 चुकाएं" (Devanagari only). Tap → AddFunds payoff (amount locked).</div>
+<span class="hint">Tap "₹2,000 चुकाएं" to start the payoff flow</span>
+<div class="frame">
+  <img src="../images/wallet-home-negative.png" alt="Wallet home — negative balance">
+  <a class="hotspot" href="add-funds-payoff-method.html"
+     style="top:30%;left:11%;width:78%;height:4.5%;" title="₹2,000 चुकाएं"></a>
+  <a class="hotspot" href="add-funds-input.html"
+     style="top:4%;left:73%;width:25%;height:4.5%;" title="+ पैसे जोड़ें"></a>
+  <a class="hotspot" href="wallet-debug.html"
+     style="top:5%;left:65%;width:7%;height:4.5%;" title="Debug"></a>
+</div>
+<div class="meta"><b>Negative balance</b> — wallet card turns red. Tap <b>₹2,000 चुकाएं</b> to open AddFunds in payoff mode (amount locked, INPUT step skipped).</div>
 </body></html>

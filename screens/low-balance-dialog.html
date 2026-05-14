@@ -2,16 +2,16 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <title>Low Balance Dialog</title>
-<style>
-  body { margin:0; padding:24px; background:#ECE9F2; display:flex; flex-direction:column; align-items:center; gap:16px; font-family:-apple-system,Segoe UI,sans-serif; }
-  .frame { box-shadow:0 12px 36px rgba(20,12,50,.18); border-radius:36px; overflow:hidden; background:#fff; }
-  img { display:block; width:auto; max-width:100%; max-height:90vh; }
-  .back { color:#D9008D; text-decoration:none; font-weight:600; align-self:flex-start; }
-  .meta { color:#555; font-size:14px; max-width:720px; text-align:center; line-height:1.5; }
-  .meta b { color:#D9008D; }
-</style>
+<link rel="stylesheet" href="../proto.css">
 </head><body>
 <a class="back" href="../index.html">← All screens</a>
-<div class="frame"><img src="../images/low-balance-dialog.png" alt="Low balance dialog"></div>
-<div class="meta"><b>Low wallet balance modal</b> — centered Dialog (replaces the earlier bottom sheet) with negative-tone wallet icon, "आपके वॉलेट में बैलेंस कम है", subtext "ऑर्डर देने के लिए आपके पास ₹500 कम हैं", three rows (ऑर्डर राशि / वॉलेट बैलेंस / देय राशि), single "₹500 पे करें" CTA. Cancel removed — scrim/back dismisses.</div>
+<span class="hint">Tap "₹500 पे करें" to top up</span>
+<div class="frame">
+  <img src="../images/low-balance-dialog.png" alt="Low balance dialog">
+  <a class="hotspot" href="add-funds-payoff-order-method.html"
+     style="top:60%;left:14%;width:72%;height:4%;" title="₹500 पे करें"></a>
+  <a class="hotspot" href="netbox-home.html"
+     style="top:5%;left:5%;width:8%;height:4.5%;" title="Back (dismiss)"></a>
+</div>
+<div class="meta"><b>Low wallet balance modal</b> — centered Dialog. Tap <b>₹500 पे करें</b> to enter AddFunds in payoff mode (amount locked). On success, the queued order auto-places.</div>
 </body></html>
